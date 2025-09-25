@@ -1,0 +1,105 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 3,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 6981639800,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "I launch the amazon application",
+            "match": {
+              "location": "com.stepdef.AmazonStepDef.i_launch_the_amazon_application()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-17T09:21:58.903Z",
+        "line": 6,
+        "name": "Search and add a product to the cart",
+        "description": "",
+        "id": "add-an-item-to-the-cart;search-and-add-a-product-to-the-cart",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 132397300,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "I search for the product",
+            "match": {
+              "location": "com.stepdef.AmazonStepDef.i_search_for_the_product()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 6279655500,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I select the first product from the search result",
+            "match": {
+              "location": "com.stepdef.AmazonStepDef.i_select_the_first_product_from_the_search_result()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 17343600,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "I switch to the product detailed page",
+            "match": {
+              "location": "com.stepdef.AmazonStepDef.i_switch_to_the_product_detailed_page()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 10538337000,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "I click on the Add To cart button",
+            "match": {
+              "location": "com.stepdef.AmazonStepDef.i_click_on_the_add_to_cart_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1248703000,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "the product should be added to the cart",
+            "match": {
+              "location": "com.stepdef.AmazonStepDef.the_product_should_be_added_to_the_cart()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Add an item to the cart",
+    "description": "",
+    "id": "add-an-item-to-the-cart",
+    "keyword": "Feature",
+    "uri": "file:src/main/java/com/test/feature/amazon.feature",
+    "tags": []
+  }
+]
